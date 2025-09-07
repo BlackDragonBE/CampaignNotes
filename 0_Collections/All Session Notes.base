@@ -1,0 +1,13 @@
+views:
+  - type: table
+    name: Table
+    filters:
+      and:
+        - file.inFolder("1_SessionNotes")
+    order:
+      - file.name
+      - startLocation
+      - sessionDate
+    columnSize:
+      file.name: 102
+      note.startLocation: 282

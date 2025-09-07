@@ -1,0 +1,20 @@
+{
+  "cssTheme": "",
+  "theme": "system",
+  "showViewHeader": true,
+  "showRibbon": true,
+  "enabledCssSnippets": [
+    "image_align",
+    "buttons",
+    "dnd5e-compendium",
+    "dnd5e-float-images",
+    "dnd5e-only-admonitions",
+    "dnd5e-only-statblock",
+    "bigger_preview",
+    "folder_icons",
+    "bigger_previews",
+    "custom"
+  ],
+  "baseFontSize": 18,
+  "accentColor": "#3073bb"
+}

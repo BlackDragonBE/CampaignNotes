@@ -1,0 +1,13 @@
+{
+  "showInlineTitle": true,
+  "focusNewTab": false,
+  "readableLineLength": false,
+  "strictLineBreaks": false,
+  "alwaysUpdateLinks": true,
+  "newFileLocation": "root",
+  "attachmentFolderPath": "_images",
+  "livePreview": true,
+  "defaultViewMode": "source",
+  "promptDelete": false,
+  "propertiesInDocument": "hidden"
+}

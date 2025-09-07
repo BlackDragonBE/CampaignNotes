@@ -1,0 +1,66 @@
+/* get more snippets at https://github.com/kmaasrud/awesome-obsidian */
+/* author: https://github.com/cannibalox & https://github.com/konhi */
+/* source: https://forum.obsidian.md/t/meta-post-common-css-hacks/1978/82 */
+
+/* _5e_readonly
+_data
+_images
+.claude
+.obsidian
+0_Collections
+1_SessionNotes
+2_Locations
+3_Characters
+4_Items
+5_Concepts
+7_Quests
+8_Custom
+9_Tools */
+
+div[data-path='_5e_readonly'] .nav-folder-title-content::before {
+  content: '🔒 ';
+}
+
+div[data-path='_data'] .nav-folder-title-content::before {
+  content: '📂 ';
+}
+
+div[data-path='_images'] .nav-folder-title-content::before {
+  content: '📋 ';
+}
+
+div[data-path='0_Collections'] .nav-folder-title-content::before {
+  content: '📚 ';
+}
+
+div[data-path='1_SessionNotes'] .nav-folder-title-content::before {
+  content: '📝 ';
+}
+
+div[data-path='2_Locations'] .nav-folder-title-content::before {
+  content: '🗺️ ';
+}
+
+div[data-path='3_Characters'] .nav-folder-title-content::before {
+  content: '🧔 ';
+}
+
+div[data-path='4_Items'] .nav-folder-title-content::before {
+  content: '⚔️ ';
+}
+
+div[data-path='5_Concepts'] .nav-folder-title-content::before {
+  content: '💡 ';
+}
+
+div[data-path='7_Quests'] .nav-folder-title-content::before {
+  content: '🗡️ ';
+}
+
+div[data-path='8_Custom'] .nav-folder-title-content::before {
+  content: '🛠️ ';
+}
+
+div[data-path='9_Tools'] .nav-folder-title-content::before {
+  content: '🤖 ';
+}

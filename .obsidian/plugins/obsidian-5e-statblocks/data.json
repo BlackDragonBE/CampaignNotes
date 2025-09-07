@@ -1,0 +1,116 @@
+{
+  "monsters": [],
+  "defaultLayouts": {},
+  "layouts": [
+    {
+      "name": "basic_5e_weapon",
+      "blocks": [
+        {
+          "type": "heading",
+          "id": "d9581a1a4bf8",
+          "properties": [
+            "name"
+          ],
+          "size": 1,
+          "fallback": "-"
+        },
+        {
+          "type": "subheading",
+          "id": "48889a4a9819",
+          "properties": [
+            "type",
+            "rarity",
+            "attunement"
+          ],
+          "fallback": "-",
+          "separator": ", ",
+          "hasRule": false,
+          "conditioned": true
+        },
+        {
+          "type": "text",
+          "id": "58a809f92abb",
+          "properties": [
+            "damage"
+          ],
+          "text": null,
+          "fallback": "-",
+          "hasRule": true,
+          "heading": "Damage"
+        },
+        {
+          "type": "text",
+          "id": "8968897b294b",
+          "properties": [
+            "features"
+          ],
+          "text": null,
+          "fallback": "-",
+          "conditioned": true,
+          "hasRule": false,
+          "heading": "Features"
+        },
+        {
+          "type": "text",
+          "id": "dbea9a19c99a",
+          "properties": [
+            "description"
+          ],
+          "text": null,
+          "fallback": "-",
+          "heading": "Description",
+          "conditioned": true
+        },
+        {
+          "type": "text",
+          "id": "989acb196aeb",
+          "properties": [
+            "set_bonus"
+          ],
+          "text": null,
+          "fallback": "-",
+          "heading": "Set Bonus",
+          "conditioned": true,
+          "headingProp": false
+        },
+        {
+          "type": "image",
+          "id": "782bcb99fab9",
+          "properties": [
+            "image"
+          ],
+          "fallback": "-",
+          "conditioned": true,
+          "hasRule": false
+        }
+      ],
+      "id": "4a29da7b891a",
+      "cssProperties": {
+        "imageWidth": "75",
+        "imageHeight": "75"
+      }
+    }
+  ],
+  "default": "basic-5e-layout",
+  "useDice": false,
+  "renderDice": false,
+  "export": true,
+  "showAdvanced": true,
+  "version": {
+    "major": 4,
+    "minor": 10,
+    "patch": 1
+  },
+  "paths": [
+    "/"
+  ],
+  "autoParse": false,
+  "disableSRD": false,
+  "tryToRenderLinks": true,
+  "debug": false,
+  "notifiedOfFantasy": false,
+  "hideConditionHelp": false,
+  "alwaysImport": false,
+  "defaultLayoutsIntegrated": true,
+  "atomicWrite": false
+}
